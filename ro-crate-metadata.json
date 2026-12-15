@@ -21,7 +21,7 @@
         {
             "@id": "./",
             "@type": "Dataset",
-            "datePublished": "2026-11-09T15:59:43.730885",
+            "datePublished": "2026-12-15T10:52:52.527126",
             "hasPart": [
                 {
                     "@id": "mgnify-amplicon-pipeline-v5-rrna-prediction.ga"
@@ -78,7 +78,7 @@
                 "@id": "#galaxy"
             },
             "url": "https://github.com/iwc-workflows/mgnify-amplicon-pipeline-v5-rrna-prediction",
-            "version": "0.5"
+            "version": "0.6"
         },
         {
             "@id": "#galaxy",
